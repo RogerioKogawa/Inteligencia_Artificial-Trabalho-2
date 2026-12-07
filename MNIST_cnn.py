@@ -1,5 +1,5 @@
-
 import pandas as pd
+import matplotlib.pyplot as plt
 from tensorflow import keras
 from sklearn.metrics import (
     accuracy_score,
@@ -95,10 +95,11 @@ def executar_cnn(pasta_base="MNIST_dataset"):
         metrics=['accuracy']
     )
 
-    # Treinamento
+    # Resumo do modelo
     model.summary()
 
-    model.fit(
+    # Treinamento
+    history = model.fit(
         X_train,
         y_train,
         epochs=EPOCHS,
@@ -106,6 +107,27 @@ def executar_cnn(pasta_base="MNIST_dataset"):
         validation_split=0.1,
         verbose=1
     )
+
+    # Curva de Loss
+    plt.figure(figsize=(8, 5))
+
+    plt.plot(
+        history.history['loss'],
+        label='Treinamento'
+    )
+
+    plt.plot(
+        history.history['val_loss'],
+        label='Validação'
+    )
+
+    plt.title('Curva de Loss - CNN')
+    plt.xlabel('Épocas')
+    plt.ylabel('Loss')
+    plt.legend()
+    plt.grid(True, linestyle='--', alpha=0.5)
+    plt.tight_layout()
+    plt.show()
 
     # Previsões
     y_pred = model.predict(X_test).argmax(axis=1)

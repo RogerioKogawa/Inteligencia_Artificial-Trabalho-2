@@ -88,7 +88,8 @@ def main():
 
     gerar_grafico(resultados)
     gerar_matrizes_confusao(resultados)
-    print("\n===== TREINANDO MLP =====")
+    
+    
     resultados_mlp = resultados[0]
 
     print("\n===== RESULTADOS MLP =====")
@@ -98,7 +99,7 @@ def main():
     print(f"F1-score:  {resultados_mlp['f1'] * 100:.2f}%")
     print(resultados_mlp['matriz_confusao'])
 
-    print("\n===== TREINANDO CNN =====")
+
     resultados_cnn = resultados[1]
 
     print("\n===== RESULTADOS CNN =====")

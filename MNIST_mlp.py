@@ -1,5 +1,6 @@
 
 import pandas as pd
+import matplotlib.pyplot as plt
 from tensorflow import keras
 from sklearn.metrics import (
     accuracy_score,
@@ -55,16 +56,35 @@ def executar_mlp(pasta_base="MNIST_dataset"):
     )
 
     # Treinamento
-    model.fit(
+    history = model.fit(
         X_train,
         y_train,
         epochs=EPOCHS,
         batch_size=BATCH_SIZE,
-        #Separa uma parte dos dados de treino para validação(no caso 10%)
         validation_split=0.1,
-        #Mostra a barra de progresso durante o treinamento
         verbose=1
     )
+
+    # Curva de Loss
+    plt.figure(figsize=(8, 5))
+
+    plt.plot(
+        history.history['loss'],
+        label='Treinamento'
+    )
+
+    plt.plot(
+        history.history['val_loss'],
+        label='Validação'
+    )
+
+    plt.title('Curva de Loss - MLP')
+    plt.xlabel('Épocas')
+    plt.ylabel('Loss')
+    plt.legend()
+    plt.grid(True, linestyle='--', alpha=0.5)
+    plt.tight_layout()
+    plt.show()
 
     # Previsões
     y_pred = model.predict(X_test).argmax(axis=1)
