@@ -60,7 +60,9 @@ def executar_mlp(pasta_base="MNIST_dataset"):
         y_train,
         epochs=EPOCHS,
         batch_size=BATCH_SIZE,
+        #Separa uma parte dos dados de treino para validação(no caso 10%)
         validation_split=0.1,
+        #Mostra a barra de progresso durante o treinamento
         verbose=1
     )
 
