@@ -56,4 +56,3 @@ python main.py
 
 O programa realizará o treinamento dos modelos MLP e CNN e apresentará as métricas de avaliação, gráficos comparativos, matrizes de confusão e curvas de Loss.
 
-Link para a parte escrita: https://docs.google.com/document/d/1qS7sjzvqyRfS51sEoj8c3JM1JxVTFWtNQv9Zm30dMOE/edit?usp=sharing
