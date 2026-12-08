@@ -1,4 +1,6 @@
 # Classificação de Imagens MNIST — MLP e CNN
+## Observações
+**A parte escrita se encontra na raiz do projeto(arquivo, Trabalho2_IA.pdf).**
 
 ## Requisitos
 
@@ -29,22 +31,6 @@ Instale as dependências:
 pip install tensorflow==2.22.0 pandas==3.1.2 matplotlib==3.11.2 scikit-learn==1.9.1
 ```
 
-### Download dos datasets
-
-Os arquivos `mnist_train.csv` e `mnist_test.csv` não estão incluídos neste repositório por serem maiores que o limite de 100 MB permitido pelo GitHub.
-
-Baixe os dois arquivos pelo Kaggle:
-
-https://www.kaggle.com/datasets/oddrationale/mnist-in-csv?resource=download
-
-Depois do download, coloque os arquivos dentro da pasta `MNIST_dataset`, na raiz do projeto, mantendo a seguinte estrutura:
-
-```text
-Inteligencia_Artificial-Trabalho-2/
-└── MNIST_dataset/
-    ├── mnist_train.csv
-    └── mnist_test.csv
-```
 
 ## Execução
 
@@ -53,7 +39,6 @@ Com o ambiente ativado, abra o terminal no diretório raiz do projeto e execute:
 ```bash
 python main.py
 ```
-## Observações
-A parte escrita se encontra na raiz do projeto(arquivo Trabalho2_IA.pdf)
+
 O programa realizará o treinamento dos modelos MLP e CNN e apresentará as métricas de avaliação, gráficos comparativos, matrizes de confusão e curvas de Loss.
 
