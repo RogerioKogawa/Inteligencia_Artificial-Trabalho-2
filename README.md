@@ -53,6 +53,7 @@ Com o ambiente ativado, abra o terminal no diretório raiz do projeto e execute:
 ```bash
 python main.py
 ```
-
+## Observações
+A parte escrita se encontra na raiz do projeto(arquivo Trabalho2_IA.pdf)
 O programa realizará o treinamento dos modelos MLP e CNN e apresentará as métricas de avaliação, gráficos comparativos, matrizes de confusão e curvas de Loss.
 
