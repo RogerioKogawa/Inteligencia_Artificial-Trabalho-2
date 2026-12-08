@@ -1,1 +1,2 @@
-MNIST_dataset/
+__pycache__/
+.vscode/
