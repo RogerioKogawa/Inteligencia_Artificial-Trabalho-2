@@ -103,5 +103,5 @@ def executar_mlp(pasta_base="MNIST_dataset"):
         ),
         "matriz_confusao": confusion_matrix(y_test, y_pred)
     }
-
+    
     return resultados
